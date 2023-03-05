@@ -1,0 +1,1 @@
+Here's the Software Architecture we are adopting with Dezign Agency. Nothing is permanent though. We expect things to change with time.
