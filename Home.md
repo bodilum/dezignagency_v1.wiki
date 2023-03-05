@@ -12,4 +12,4 @@
    6. Reliability
    7. Efficiency
 
-* Last Update
+* Updates
